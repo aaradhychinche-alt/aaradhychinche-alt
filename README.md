@@ -43,18 +43,7 @@
 <h2 align="center"> Technologies &amp; Tools</h2>
 
 <p align="center">
-  <strong>Infrastructure</strong><br>
-  Go · Rust · Kubernetes · Docker · Linux
-</p>
-
-<p align="center">
-  <strong>Observability &amp; Testing</strong><br>
-  Prometheus · Grafana · Playwright
-</p>
-
-<p align="center">
-  <strong>Applications &amp; Data</strong><br>
-  TypeScript · Python · React · Node.js · PostgreSQL
+  <img src="./assets/technology-stack.svg" width="540" alt="Infrastructure: Go, Rust, Kubernetes, Docker, Linux. Observability and Testing: Prometheus, Grafana, Playwright. Applications and Data: TypeScript, Python, React, Node.js, PostgreSQL.">
 </p>
 
 <h2 align="center">Selected Projects</h2>
