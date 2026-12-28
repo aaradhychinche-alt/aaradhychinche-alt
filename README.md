@@ -38,12 +38,18 @@
 <h2 align="center"> Technologies &amp; Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,ts,go,rust,py&amp;theme=dark" alt="React, Next.js, Node.js, Express, TypeScript, Go, Rust, and Python">
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,postgres,mongodb,redis,mysql&amp;theme=dark" alt="HTML, CSS, Tailwind CSS, Bootstrap, PostgreSQL, MongoDB, Redis, and MySQL">
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,kubernetes,prometheus,grafana&amp;theme=dark" alt="Git, GitHub, Linux, Docker, Kubernetes, Prometheus, and Grafana">&nbsp;
-  <img src="./assets/playwright-tile.svg" width="48" height="48" alt="Playwright">
+  <strong>Infrastructure</strong><br>
+  Go · Rust · Kubernetes · Docker · Linux
+</p>
+
+<p align="center">
+  <strong>Observability &amp; Testing</strong><br>
+  Prometheus · Grafana · Playwright
+</p>
+
+<p align="center">
+  <strong>Applications &amp; Data</strong><br>
+  TypeScript · Python · React · Node.js · PostgreSQL
 </p>
 
 <h2 align="center">Selected Projects</h2>
