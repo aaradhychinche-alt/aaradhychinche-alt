@@ -24,6 +24,12 @@ I’ve also contributed fixes, CI improvements, and documentation across open-so
 
 ## Selected projects
 
+### [Wattson](https://github.com/aaradhychinche-alt/wattson)
+
+Simulates optimizations for AI cloud workloads, requires human approval before applying a change, and verifies the result against the original baseline.
+
+<sub>Python · Temporal</sub>
+
 ### [License Service](https://github.com/aaradhychinche-alt/License_Service)
 
 A Kubernetes service that verifies signed licenses, exposes their status in Prometheus, and uses KEDA to scale down workloads when a license expires.
@@ -56,4 +62,6 @@ A mobile app for tracking personal loans, partial repayments, and overdue balanc
 | **Observability & testing** | ![Prometheus](https://img.shields.io/badge/Prometheus-302737?style=for-the-badge&logo=prometheus&logoColor=F7DCE4) ![Grafana](https://img.shields.io/badge/Grafana-302737?style=for-the-badge&logo=grafana&logoColor=F7DCE4) ![Playwright](https://img.shields.io/badge/Playwright-302737?style=for-the-badge) |
 | **Applications & data** | ![TypeScript](https://img.shields.io/badge/TypeScript-252c3a?style=for-the-badge&logo=typescript&logoColor=F7DCE4) ![Python](https://img.shields.io/badge/Python-252c3a?style=for-the-badge&logo=python&logoColor=F7DCE4) ![React](https://img.shields.io/badge/React-252c3a?style=for-the-badge&logo=react&logoColor=F7DCE4) ![Node.js](https://img.shields.io/badge/Node.js-252c3a?style=for-the-badge&logo=nodedotjs&logoColor=F7DCE4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252c3a?style=for-the-badge&logo=postgresql&logoColor=F7DCE4) |
 
-<a href="https://github.com/users/aaradhychinche-alt/contributions"><img src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg" width="100%" alt="Spider-Verse 3D skyline of Aaradhy Chinche’s public GitHub contributions"></a>
+<a href="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg"><img src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg" width="100%" alt="Spider-Verse 3D skyline of Aaradhy Chinche’s public GitHub contributions"></a>
+
+[Open the interactive skyline](https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg) to hover over a day or click it to pin its contribution count.
