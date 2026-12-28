@@ -2,18 +2,13 @@
 
 <table width="100%">
   <tr>
-    <td width="30%" align="center">
-      <a href="https://music.youtube.com/">
-        <img src="./assets/youtube-music.svg" width="236" alt="Open YouTube Music">
-      </a>
-    </td>
-    <td width="23%" align="center">
+    <td width="34%" align="center">
       <h3>Connect :)</h3>
       <a href="https://www.linkedin.com/in/aaradhy-chinche/"><img src="./assets/connect-linkedin.svg" width="126" alt="LinkedIn"></a><br>
       <a href="mailto:aaradhychinche@gmail.com"><img src="./assets/connect-email.svg" width="126" alt="Email"></a>
     </td>
-    <td width="47%" align="center">
-      <a href="https://github.com/aaradhychinche-alt#activity">
+    <td width="66%" align="center">
+      <a href="https://github.com/users/aaradhychinche-alt/contributions">
         <img src="https://streak-stats.demolab.com/?user=aaradhychinche-alt&amp;theme=dark&amp;hide_border=true&amp;background=151619&amp;stroke=4B333B&amp;ring=E56171&amp;fire=F47880&amp;currStreakLabel=F47880&amp;sideLabels=E4DDE3&amp;dates=BFB3BA&amp;currStreakNum=F7F6F4&amp;sideNums=F7F6F4&amp;card_width=430&amp;disable_animations=true" width="430" alt="GitHub contributions, current streak, and longest streak">
       </a>
     </td>
@@ -61,12 +56,4 @@ A mobile app for tracking personal loans, partial repayments, and overdue balanc
 | Observability and testing | Prometheus, Grafana, Playwright |
 | Applications and data | TypeScript, Python, React, Node.js, PostgreSQL |
 
-## Activity
-
-[![Public GitHub contribution activity snapshot](./assets/profile-activity.svg)](https://github.com/aaradhychinche-alt#contribution-graph)
-
-[Live contribution history](https://github.com/aaradhychinche-alt#contribution-graph)
-
-## Engineering direction
-
-With WhatBreaks, I’m focused on making Kubernetes impact reports easier to verify. I want someone reviewing a proposed change to be able to follow the dependency path and see what evidence supports it.
+<a href="https://github.com/users/aaradhychinche-alt/contributions"><img src="./assets/spider-verse-skyline.svg" width="100%" alt="Spider-Verse 3D skyline of Aaradhy Chinche’s public GitHub contributions"></a>
