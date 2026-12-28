@@ -1,11 +1,5 @@
 <img src="./assets/spider-verse-banner.svg" width="100%" alt="Aaradhy Chinche, Friendly Neighbourhood Builder. Red halftone skyline with a spider emblem.">
 
-## WhatBreaks
-
-I founded [WhatBreaks](https://github.com/WhatBreaks) to help people see what a Kubernetes change could break before they apply it. It maps dependencies from a read-only cluster scan and shows which workloads, services, and routes could be affected by a change.
-
-[WhatBreaks on GitHub](https://github.com/WhatBreaks/WhatBreaks) · [whatbreaks.dev](https://www.whatbreaks.dev/)
-
 <table width="100%">
   <tr>
     <td width="30%" align="center">
@@ -14,9 +8,9 @@ I founded [WhatBreaks](https://github.com/WhatBreaks) to help people see what a 
       </a>
     </td>
     <td width="23%" align="center">
-      <strong>Connect</strong><br>
-      <a href="https://www.linkedin.com/in/aaradhy-chinche/">LinkedIn</a><br>
-      <a href="https://www.whatbreaks.dev/">WhatBreaks website</a>
+      <h3>Connect :)</h3>
+      <a href="https://www.linkedin.com/in/aaradhy-chinche/"><img src="./assets/connect-linkedin.svg" width="126" alt="LinkedIn"></a><br>
+      <a href="mailto:aaradhychinche@gmail.com"><img src="./assets/connect-email.svg" width="126" alt="Email"></a>
     </td>
     <td width="47%" align="center">
       <a href="https://github.com/aaradhychinche-alt#activity">
@@ -26,11 +20,12 @@ I founded [WhatBreaks](https://github.com/WhatBreaks) to help people see what a 
   </tr>
 </table>
 
-[![KubeStellar Contributions](./assets/kubestellar-contributions.svg)](https://github.com/pulls?q=is%3Apr+author%3Aaaradhychinche-alt+org%3Akubestellar)
 
 ## About
 
-I’m a computer science student working on Kubernetes tooling, observability, and reliability. I built a [pipeline observability demo](https://github.com/aaradhychinche-alt/observability-demo) that uses per-stage metrics and correlated logs to show where a message pipeline failed.
+I’m a computer science student working on Kubernetes tooling, observability, and reliability. I founded [WhatBreaks](https://www.whatbreaks.dev/) and built its [open-source tool](https://github.com/WhatBreaks/WhatBreaks) to show which workloads, services, and routes a Kubernetes change could affect before it’s applied.
+
+I’ve also contributed fixes, CI improvements, and documentation across open-source projects including KubeStellar, Konflux CI, Volcano, and WasmEdge. My [pipeline observability demo](https://github.com/aaradhychinche-alt/observability-demo) shows how per-stage metrics and correlated logs can help pinpoint where a message pipeline failed.
 
 ## Selected projects
 
@@ -65,10 +60,6 @@ A mobile app for tracking personal loans, partial repayments, and overdue balanc
 | Infrastructure | Go, Kubernetes, Docker, Linux |
 | Observability and testing | Prometheus, Grafana, Playwright |
 | Applications and data | TypeScript, Python, React, Node.js, PostgreSQL |
-
-## Open source
-
-At KubeStellar, I added [live cluster data to the Console’s Flatcar monitoring card](https://github.com/kubestellar/console/pull/2232) and documented [how CI runs Argo CD integration tests](https://github.com/kubestellar/docs/pull/753).
 
 ## Activity
 
