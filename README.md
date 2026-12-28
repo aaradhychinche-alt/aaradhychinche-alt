@@ -65,3 +65,5 @@ A mobile app for tracking personal loans, partial repayments, and overdue balanc
 <a href="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg"><img src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg" width="100%" alt="Spider-Verse 3D skyline of Aaradhy Chinche’s public GitHub contributions"></a>
 
 [Open the interactive skyline](https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg) to hover over a day or click it to pin its contribution count.
+
+<img src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/profile-stats.svg" width="100%" alt="Language breakdown for public repositories and a radar chart of commits, issues, pull requests, reviews, and new repositories over the last 365 days.">
