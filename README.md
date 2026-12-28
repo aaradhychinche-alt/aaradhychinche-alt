@@ -46,6 +46,8 @@
   <img src="./assets/technology-stack.svg" width="540" alt="Infrastructure: Go, Rust, Kubernetes, Docker, Linux. Observability and Testing: Prometheus, Grafana, Playwright. Applications and Data: TypeScript, Python, React, Node.js, PostgreSQL.">
 </p>
 
+<br><br>
+
 <h2 align="center">Selected Projects</h2>
 
 <p align="center">
