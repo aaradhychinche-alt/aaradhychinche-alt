@@ -9,6 +9,7 @@ on:
     paths:
       - .github/workflows/refresh-skyline.yml
       - scripts/render-skyline.py
+      - scripts/render-language-card.py
 
 concurrency:
   group: refresh-contribution-skyline
@@ -38,14 +39,24 @@ jobs:
           PROFILE_OWNER: ${{ github.repository_owner }}
         run: python3 scripts/render-skyline.py "$PROFILE_OWNER" skyline-output/assets/spider-verse-skyline.svg
 
+      - name: Render repository languages
+        continue-on-error: true
+        env:
+          PROFILE_OWNER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/render-language-card.py "$PROFILE_OWNER" skyline-output/assets/repository-languages.svg
+
       - name: Publish changes
         working-directory: skyline-output
         run: |
           git add assets/spider-verse-skyline.svg
+          if test -f assets/repository-languages.svg; then
+            git add assets/repository-languages.svg
+          fi
           if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh contribution skyline'
+          git commit -m 'Refresh profile charts'
           git push origin HEAD:skyline
