@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="824" height="252" viewBox="0 0 824 252" role="img" aria-labelledby="title"><title id="title">Aaradhy Chinche, founder of WhatBreaks</title><defs><clipPath id="panel"><path d="M550 0h274v252H474Z"/></clipPath></defs><path fill="#151619" d="M0 0h824v252H0z"/><path fill="#b93b45" d="M550 0h274v252H474z"/><g clip-path="url(#panel)">
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="252" viewBox="0 0 824 252" role="img" aria-labelledby="title"><title id="title">Aaradhy Chinche, Friendly Neighbourhood Builder</title><defs><clipPath id="panel"><path d="M550 0h274v252H474Z"/></clipPath></defs><path fill="#151619" d="M0 0h824v252H0z"/><path fill="#b93b45" d="M550 0h274v252H474z"/><g clip-path="url(#panel)">
   <defs>
     <pattern id="halftone" width="10" height="10" patternUnits="userSpaceOnUse">
       <circle cx="5" cy="5" r="2.65" fill="#24161b" opacity=".66"/>
@@ -11,6 +11,6 @@
       <text x="0" y="102">AARADHY</text>
       <text x="0" y="157">CHINCHE</text>
     </g>
-    <text x="42" y="207" fill="#d9dfe6" font-size="17" font-weight="500">Founder of WhatBreaks</text>
+    <text x="42" y="207" fill="#d9dfe6" font-size="17" font-weight="500">Friendly Neighbourhood Builder</text>
   </g>
 </svg>
