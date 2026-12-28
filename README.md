@@ -1,7 +1,7 @@
 <img src="./assets/spider-verse-banner.svg" width="100%" alt="Aaradhy Chinche, Friendly Neighbourhood Builder. Red halftone skyline with a spider emblem.">
 
 <p align="center">
-  <a href="https://github.com/sponsors/aaradhychinche-alt"><img src="./assets/sponsor.svg" width="151" height="36" alt="Sponsor Aaradhy Chinche on GitHub"></a>
+  <a href="https://github.com/sponsors/aaradhychinche-alt"><img src="./assets/sponsor.svg" width="75" height="25" alt="Sponsor Aaradhy Chinche on GitHub"></a>
 </p>
 
 <table width="100%">
