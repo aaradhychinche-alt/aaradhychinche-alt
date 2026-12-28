@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="170" viewBox="0 0 360 170" role="img" aria-labelledby="title">
-<title id="title">Wattson. Simulates optimizations for AI cloud workloads, requires human approval before applying a change, and verifies the result against the original baseline.</title>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141924"/><stop offset="1" stop-color="#261a26"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="358" height="168" rx="9"/></clipPath></defs>
-<rect x=".5" y=".5" width="359" height="169" rx="10" fill="url(#bg)" stroke="#5b3b50"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="147" viewBox="0 0 360 147" role="img" aria-labelledby="title">
+<title id="title">Wattson. Simulates AI cloud optimizations, gates changes on human approval, and checks results against the baseline.</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141924"/><stop offset="1" stop-color="#261a26"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="358" height="145" rx="9"/></clipPath></defs>
+<rect x=".5" y=".5" width="359" height="146" rx="10" fill="url(#bg)" stroke="#5b3b50"/>
 <g clip-path="url(#frame)" fill="none" stroke="#8a526b" opacity=".24">
 <path d="M354 3L255 2M354 3L265 40M354 3L289 68M354 3L336 79M354 3L367 82M276 2Q288 6 283 19Q303 19 303 32Q325 31 328 46Q345 38 363 58M304 2Q318 8 309 21Q325 19 325 32Q336 26 344 39Q351 32 360 39"/>
 </g>
@@ -9,10 +9,9 @@
 <path d="M330 18h9v9m0-9-9 9" fill="none" stroke="#d190a8" stroke-width="1.4"/>
 <g font-family="Arial,sans-serif">
   <text x="180" y="46" text-anchor="middle" font-size="22" font-weight="700" fill="#f7eff5">Wattson</text>
-  <text x="180" y="68" text-anchor="middle" font-size="12.5" fill="#e3d8e5">Simulates optimizations for AI cloud workloads,</text>
-  <text x="180" y="85" text-anchor="middle" font-size="12.5" fill="#e3d8e5">requires human approval before applying a change,</text>
-  <text x="180" y="102" text-anchor="middle" font-size="12.5" fill="#e3d8e5">and verifies the result against the original</text>
-  <text x="180" y="119" text-anchor="middle" font-size="12.5" fill="#e3d8e5">baseline.</text>
-  <rect x="118" y="136" width="53" height="20" rx="5" fill="#282130" stroke="#4c354b"/><text x="144.5" y="149.5" text-anchor="middle" font-size="10.5" fill="#f0c8d8">Python</text><rect x="177" y="136" width="65" height="20" rx="5" fill="#282130" stroke="#4c354b"/><text x="209.5" y="149.5" text-anchor="middle" font-size="10.5" fill="#f0c8d8">Temporal</text>
+  <text x="180" y="65" text-anchor="middle" font-size="12.5" fill="#e3d8e5">Simulates AI cloud optimizations, gates changes</text>
+  <text x="180" y="81" text-anchor="middle" font-size="12.5" fill="#e3d8e5">on human approval, and checks results against the</text>
+  <text x="180" y="97" text-anchor="middle" font-size="12.5" fill="#e3d8e5">baseline.</text>
+  <rect x="118" y="113" width="53" height="20" rx="5" fill="#282130" stroke="#4c354b"/><text x="144.5" y="126.5" text-anchor="middle" font-size="10.5" fill="#f0c8d8">Python</text><rect x="177" y="113" width="65" height="20" rx="5" fill="#282130" stroke="#4c354b"/><text x="209.5" y="126.5" text-anchor="middle" font-size="10.5" fill="#f0c8d8">Temporal</text>
 </g>
 </svg>
