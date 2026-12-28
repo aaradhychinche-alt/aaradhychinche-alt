@@ -1,146 +1,61 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E23636,100:004DAA&height=220&section=header&text=Aaradhy%20Chinche&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlign=50" width="100%" />
+<img src="./assets/spider-verse-banner.svg" width="100%" alt="Aaradhy Chinche, founder of WhatBreaks. Red halftone skyline with a spider emblem.">
 
-<p align="center">
-  <a href="https://github.com/sponsors/aaradhychinche-alt">
-    <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge"
-         alt="Sponsor me on GitHub" />
-  </a>
-</p>
+## WhatBreaks
 
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=004DAA&center=true&vCenter=true&width=800&lines=The+Friendly+Neighborhood+Developer;Full-Stack+Web+Developer;Cybersecurity+Enthusiast;Building+Scalable+Backends;DevOps+Learner" alt="Typing Subtitle" />
-</div>
+I founded [WhatBreaks](https://github.com/WhatBreaks) to help people see what a Kubernetes change could break before they apply it. It maps dependencies from a read-only cluster scan and shows which workloads, services, and routes could be affected by a change.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/aaradhy-chinche/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="30" />
-  </a>
-  &nbsp;
-  <a href="mailto:aaradhychinche@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-E23636?style=for-the-badge&logo=gmail&logoColor=white" height="30" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/aaradhychinche-alt">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="30" />
-  </a>
-</div>
+[WhatBreaks on GitHub](https://github.com/WhatBreaks/WhatBreaks) · [whatbreaks.dev](https://www.whatbreaks.dev/) · [LinkedIn](https://www.linkedin.com/in/aaradhy-chinche/)
 
-<br/>
+[![KubeStellar Contributions](./assets/kubestellar-contributions.svg)](https://github.com/pulls?q=is%3Apr+author%3Aaaradhychinche-alt+org%3Akubestellar)
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-</div>
+## About
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="60%">
-        <h3>🕷️ About Me</h3>
-        <p align="center">
-          Just your friendly neighborhood <b>Developer</b>, spinning webs of clean code and securing systems from bugs and villains. My spider-sense tingles for <b>Full-Stack Architectures</b> and <b>Cybersecurity</b>.
-        </p>
-        <p align="center">
-          🚀 <b>Mission:</b> Saving the web, one commit at a time.<br>
-          🕸️ <b>Training:</b> Mastering WASM,Kubernetes & DevOps.<br>
-          ⚡ <b>Motto:</b> <i>"With great power comes great responsibility... to document your code."</i>
-        </p>
-      </td>
-      <td align="center" width="40%">
-        <img src="https://media.giphy.com/media/l36kU80xPf0ojG0Erg/giphy.gif" width="100%" alt="Spiderman Pointing" />
-      </td>
-    </tr>
-  </table>
-</div>
+I’m a computer science student working on Kubernetes tooling, observability, and reliability. I built a [pipeline observability demo](https://github.com/aaradhychinche-alt/observability-demo) that uses per-stage metrics and correlated logs to show where a message pipeline failed.
 
-<br/>
+## Selected projects
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-</div>
+### [License Service](https://github.com/aaradhychinche-alt/License_Service)
 
-<h2 align="center">🕸️ Technologies & Tools</h2>
+A Kubernetes service that verifies signed licenses, exposes their status in Prometheus, and uses KEDA to scale down workloads when a license expires.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,go,java,python&theme=dark" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,mysql,postgres,mongodb,redis&theme=dark" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,k8s,grafana,jenkins&theme=dark" />
-</div>
+<sub>Go · Kubernetes · Prometheus · KEDA</sub>
 
-<br/>
+### [PayVault](https://github.com/aaradhychinche-alt/PayVault)
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" />
-</div>
+Matches Razorpay payments against settlement batches, flags discrepancies, and records how each case was resolved.
 
-<h2 align="center">📈 Hero Stats</h2>
+<sub>Node.js · PostgreSQL · Redis</sub>
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats-fast.vercel.app/api?username=aaradhychinche-alt&show_icons=true&bg_color=0d1117&title_color=E23636&text_color=ffffff&icon_color=004DAA&border_color=E23636&rank_icon=github&count_private=true&include_all_commits=true" height="150" alt="GitHub Stats" />
-      </td>
-      <td>
-        <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aaradhychinche-alt&layout=compact&bg_color=0d1117&title_color=E23636&text_color=ffffff&icon_color=004DAA&border_color=E23636&hide_border=true&langs_count=6" height="150" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-  <br/>
- <img src="https://streak-stats.demolab.com?user=aaradhychinche-alt&theme=dark&ring=E23636&fire=004DAA&currStreakLabel=ffffff&hide_border=true" />
-</div>
+### [Kal](https://github.com/aaradhychinche-alt/kal)
 
-<br/>
+A Sarvam hackathon project that turns a voice note into a service call, navigates the phone menu, and reports the outcome.
 
-<h2 align="center">🚀 Featured Missions</h2>
+<sub>Python · Sarvam</sub>
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td align="center" width="33%">
-        <a href="https://github.com/aaradhychinche-alt/Fnatics-project-">
-          <br/>
-          <b>🔥 Project Fnatics</b>
-          <br/>
-          <sub>Community Platform</sub>
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/aaradhychinche-alt/photography-club">
-          <br/>
-          <b>📸 Photography Club</b>
-          <br/>
-          <sub>Visual Storytelling</sub>
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://github.com/aaradhychinche-alt/Merch-Startup">
-          <br/>
-          <b>👕 Merch Startup</b>
-          <br/>
-          <sub>E-Commerce Store</sub>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+### [MiniLedger](https://github.com/aaradhychinche-alt/MiniLedger)
 
-<br/>
+A mobile app for tracking personal loans, partial repayments, and overdue balances.
 
-<!-- Snake Animation -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/output/github-contribution-grid-snake-spiderman.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/output/github-contribution-grid-snake-spiderman.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/output/github-contribution-grid-snake-spiderman.svg">
-  </picture>
-</div>
+<sub>React Native · TypeScript · PostgreSQL</sub>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:004DAA,100:E23636&height=100&section=footer" width="100%" />
-  <br/>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=aaradhychinche-alt&style=flat-square&color=E23636" alt="Profile Views" />
-</div>
+## Technical stack
+
+| Area | Tools |
+| --- | --- |
+| Infrastructure | Go, Kubernetes, Docker, Linux |
+| Observability and testing | Prometheus, Grafana, Playwright |
+| Applications and data | TypeScript, Python, React, Node.js, PostgreSQL |
+
+## Open source
+
+At KubeStellar, I added [live cluster data to the Console’s Flatcar monitoring card](https://github.com/kubestellar/console/pull/2232) and documented [how CI runs Argo CD integration tests](https://github.com/kubestellar/docs/pull/753).
+
+## Activity
+
+[![Public GitHub contribution activity snapshot](./assets/profile-activity.svg)](https://github.com/aaradhychinche-alt#contribution-graph)
+
+[Live contribution history](https://github.com/aaradhychinche-alt#contribution-graph)
+
+## Engineering direction
+
+With WhatBreaks, I’m focused on making Kubernetes impact reports easier to verify. I want someone reviewing a proposed change to be able to follow the dependency path and see what evidence supports it.
