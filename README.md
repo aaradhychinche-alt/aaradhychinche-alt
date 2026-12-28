@@ -66,7 +66,7 @@
 
 <h2 align="center">📈 Hero Stats</h2>
 
-<table width="100%">
+<table align="center" width="100%">
   <tr>
     <td width="55%" align="center">
       <img src="https://github-readme-stats-fast.vercel.app/api?username=aaradhychinche-alt&amp;show_icons=true&amp;bg_color=151619&amp;title_color=FF8CA0&amp;text_color=F3EBF0&amp;icon_color=C76C91&amp;border_color=694356&amp;rank_icon=github&amp;include_all_commits=true&amp;disable_animations=true" height="150" alt="GitHub stats for Aaradhy Chinche">
