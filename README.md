@@ -1,4 +1,4 @@
-<img src="./assets/spider-verse-banner.svg" width="100%" alt="Aaradhy Chinche, founder of WhatBreaks. Red halftone skyline with a spider emblem.">
+<img src="./assets/spider-verse-banner.svg" width="100%" alt="Aaradhy Chinche, Friendly Neighbourhood Builder. Red halftone skyline with a spider emblem.">
 
 ## WhatBreaks
 
