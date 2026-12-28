@@ -6,12 +6,17 @@
 
 <table width="100%">
   <tr>
-    <td width="34%" align="center">
+    <td width="30%" align="center">
+      <a href="https://listenbrainz.org/user/aaradhychinche/embed/playing-now">
+        <img src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/listening-card/assets/listening.svg" width="280" alt="Current or most recent track on ListenBrainz">
+      </a>
+    </td>
+    <td width="24%" align="center">
       <h3>Connect :)</h3>
       <a href="https://www.linkedin.com/in/aaradhy-chinche/"><img src="./assets/connect-linkedin.svg" width="126" alt="LinkedIn"></a><br>
       <a href="mailto:aaradhychinche@gmail.com"><img src="./assets/connect-email.svg" width="126" alt="Email"></a>
     </td>
-    <td width="66%" align="center">
+    <td width="46%" align="center">
       <a href="https://github.com/users/aaradhychinche-alt/contributions">
         <img src="https://streak-stats.demolab.com/?user=aaradhychinche-alt&amp;theme=dark&amp;hide_border=true&amp;background=151619&amp;stroke=4B333B&amp;ring=E56171&amp;fire=F47880&amp;currStreakLabel=F47880&amp;sideLabels=E4DDE3&amp;dates=BFB3BA&amp;currStreakNum=F7F6F4&amp;sideNums=F7F6F4&amp;card_width=430&amp;disable_animations=true" width="430" alt="GitHub contributions, current streak, and longest streak">
       </a>
