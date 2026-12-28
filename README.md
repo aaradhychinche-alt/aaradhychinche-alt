@@ -52,8 +52,8 @@ A mobile app for tracking personal loans, partial repayments, and overdue balanc
 
 | Area | Tools |
 | --- | --- |
-| Infrastructure | Go, Kubernetes, Docker, Linux |
-| Observability and testing | Prometheus, Grafana, Playwright |
-| Applications and data | TypeScript, Python, React, Node.js, PostgreSQL |
+| **Infrastructure** | ![Go](https://img.shields.io/badge/Go-342330?style=for-the-badge&logo=go&logoColor=F7DCE4) ![Rust](https://img.shields.io/badge/Rust-342330?style=for-the-badge&logo=rust&logoColor=F7DCE4) ![Kubernetes](https://img.shields.io/badge/Kubernetes-342330?style=for-the-badge&logo=kubernetes&logoColor=F7DCE4) ![Docker](https://img.shields.io/badge/Docker-342330?style=for-the-badge&logo=docker&logoColor=F7DCE4) ![Linux](https://img.shields.io/badge/Linux-342330?style=for-the-badge&logo=linux&logoColor=F7DCE4) |
+| **Observability & testing** | ![Prometheus](https://img.shields.io/badge/Prometheus-302737?style=for-the-badge&logo=prometheus&logoColor=F7DCE4) ![Grafana](https://img.shields.io/badge/Grafana-302737?style=for-the-badge&logo=grafana&logoColor=F7DCE4) ![Playwright](https://img.shields.io/badge/Playwright-302737?style=for-the-badge) |
+| **Applications & data** | ![TypeScript](https://img.shields.io/badge/TypeScript-252c3a?style=for-the-badge&logo=typescript&logoColor=F7DCE4) ![Python](https://img.shields.io/badge/Python-252c3a?style=for-the-badge&logo=python&logoColor=F7DCE4) ![React](https://img.shields.io/badge/React-252c3a?style=for-the-badge&logo=react&logoColor=F7DCE4) ![Node.js](https://img.shields.io/badge/Node.js-252c3a?style=for-the-badge&logo=nodedotjs&logoColor=F7DCE4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252c3a?style=for-the-badge&logo=postgresql&logoColor=F7DCE4) |
 
-<a href="https://github.com/users/aaradhychinche-alt/contributions"><img src="./assets/spider-verse-skyline.svg" width="100%" alt="Spider-Verse 3D skyline of Aaradhy Chinche’s public GitHub contributions"></a>
+<a href="https://github.com/users/aaradhychinche-alt/contributions"><img src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg" width="100%" alt="Spider-Verse 3D skyline of Aaradhy Chinche’s public GitHub contributions"></a>
