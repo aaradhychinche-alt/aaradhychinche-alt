@@ -46,37 +46,23 @@
   <img src="./assets/playwright-tile.svg" width="48" height="48" alt="Playwright">
 </p>
 
-## Selected projects
+<h2 align="center">Selected Projects</h2>
 
-### [Wattson](https://github.com/aaradhychinche-alt/wattson)
+<p align="center">
+  <a href="https://github.com/aaradhychinche-alt/wattson"><img src="./assets/projects/wattson.svg" width="360" alt="Wattson. Simulates optimizations for AI cloud workloads, requires human approval before applying a change, and verifies the result against the original baseline. Tools: Python, Temporal."></a>
+  &nbsp;
+  <a href="https://github.com/aaradhychinche-alt/License_Service"><img src="./assets/projects/license-service.svg" width="360" alt="License Service. A Kubernetes service that verifies signed licenses, exposes their status in Prometheus, and uses KEDA to scale down workloads when a license expires. Tools: Go, Kubernetes, Prometheus, KEDA."></a>
+</p>
 
-Simulates optimizations for AI cloud workloads, requires human approval before applying a change, and verifies the result against the original baseline.
+<p align="center">
+  <a href="https://github.com/aaradhychinche-alt/PayVault"><img src="./assets/projects/payvault.svg" width="360" alt="PayVault. Matches Razorpay payments against settlement batches, flags discrepancies, and records how each case was resolved. Tools: Node.js, PostgreSQL, Redis."></a>
+  &nbsp;
+  <a href="https://github.com/aaradhychinche-alt/kal"><img src="./assets/projects/kal.svg" width="360" alt="Kal. A Sarvam hackathon project that turns a voice note into a service call, navigates the phone menu, and reports the outcome. Tools: Python, Sarvam."></a>
+</p>
 
-<sub>Python · Temporal</sub>
-
-### [License Service](https://github.com/aaradhychinche-alt/License_Service)
-
-A Kubernetes service that verifies signed licenses, exposes their status in Prometheus, and uses KEDA to scale down workloads when a license expires.
-
-<sub>Go · Kubernetes · Prometheus · KEDA</sub>
-
-### [PayVault](https://github.com/aaradhychinche-alt/PayVault)
-
-Matches Razorpay payments against settlement batches, flags discrepancies, and records how each case was resolved.
-
-<sub>Node.js · PostgreSQL · Redis</sub>
-
-### [Kal](https://github.com/aaradhychinche-alt/kal)
-
-A Sarvam hackathon project that turns a voice note into a service call, navigates the phone menu, and reports the outcome.
-
-<sub>Python · Sarvam</sub>
-
-### [MiniLedger](https://github.com/aaradhychinche-alt/MiniLedger)
-
-A mobile app for tracking personal loans, partial repayments, and overdue balances.
-
-<sub>React Native · TypeScript · PostgreSQL</sub>
+<p align="center">
+  <a href="https://github.com/aaradhychinche-alt/MiniLedger"><img src="./assets/projects/miniledger.svg" width="360" alt="MiniLedger. A mobile app for tracking personal loans, partial repayments, and overdue balances. Tools: React Native, TypeScript, PostgreSQL."></a>
+</p>
 
 <h2 align="center">📈 Hero Stats</h2>
 
