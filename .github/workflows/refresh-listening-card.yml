@@ -1,0 +1,45 @@
+name: Refresh listening card
+
+on:
+  schedule:
+    - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-listening-card.yml'
+      - 'scripts/listening-card.mjs'
+      - 'scripts/update-listening-card.mjs'
+
+concurrency:
+  group: refresh-listening-card
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: listening-card
+          path: listening-output
+      - name: Fetch ListenBrainz and render
+        run: node scripts/update-listening-card.mjs listening-output/assets/listening.svg
+      - name: Publish changes
+        working-directory: listening-output
+        run: |
+          git add assets/listening.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh listening card'
+          git push origin HEAD:listening-card
