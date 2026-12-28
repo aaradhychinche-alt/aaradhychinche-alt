@@ -4,7 +4,27 @@
 
 I founded [WhatBreaks](https://github.com/WhatBreaks) to help people see what a Kubernetes change could break before they apply it. It maps dependencies from a read-only cluster scan and shows which workloads, services, and routes could be affected by a change.
 
-[WhatBreaks on GitHub](https://github.com/WhatBreaks/WhatBreaks) · [whatbreaks.dev](https://www.whatbreaks.dev/) · [LinkedIn](https://www.linkedin.com/in/aaradhy-chinche/)
+[WhatBreaks on GitHub](https://github.com/WhatBreaks/WhatBreaks) · [whatbreaks.dev](https://www.whatbreaks.dev/)
+
+<table width="100%">
+  <tr>
+    <td width="30%" align="center">
+      <a href="https://music.youtube.com/">
+        <img src="./assets/youtube-music.svg" width="236" alt="Open YouTube Music">
+      </a>
+    </td>
+    <td width="23%" align="center">
+      <strong>Connect</strong><br>
+      <a href="https://www.linkedin.com/in/aaradhy-chinche/">LinkedIn</a><br>
+      <a href="https://www.whatbreaks.dev/">WhatBreaks website</a>
+    </td>
+    <td width="47%" align="center">
+      <a href="https://github.com/aaradhychinche-alt#activity">
+        <img src="https://streak-stats.demolab.com/?user=aaradhychinche-alt&amp;theme=dark&amp;hide_border=true&amp;background=151619&amp;stroke=4B333B&amp;ring=E56171&amp;fire=F47880&amp;currStreakLabel=F47880&amp;sideLabels=E4DDE3&amp;dates=BFB3BA&amp;currStreakNum=F7F6F4&amp;sideNums=F7F6F4&amp;card_width=430&amp;disable_animations=true" width="430" alt="GitHub contributions, current streak, and longest streak">
+      </a>
+    </td>
+  </tr>
+</table>
 
 [![KubeStellar Contributions](./assets/kubestellar-contributions.svg)](https://github.com/pulls?q=is%3Apr+author%3Aaaradhychinche-alt+org%3Akubestellar)
 
