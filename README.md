@@ -1,21 +1,20 @@
 <img src="./assets/spider-verse-banner.svg" width="100%" alt="Aaradhy Chinche, Friendly Neighbourhood Builder. Red halftone skyline with a spider emblem.">
 
-<table width="100%">
+<table align= "center" width="100%">
   <tr>
     <td width="62%" align="center">
-      <strong>Connect :)</strong><br>
+      <strong  >Connect :)</strong><br>
       <a href="https://www.linkedin.com/in/aaradhy-chinche/"><img src="./assets/connect-linkedin.svg" width="105" alt="LinkedIn"></a>
       <a href="mailto:aaradhychinche@gmail.com"><img src="./assets/connect-email.svg" width="105" alt="Email"></a>
       <a href="https://github.com/sponsors/aaradhychinche-alt"><img src="./assets/sponsor.svg" width="105" alt="Sponsor Aaradhy Chinche on GitHub"></a>
-    </td>
-    <td width="38%" align="center">
-      <a href="https://listenbrainz.org/user/aaradhychinche/embed/playing-now">
-        <img src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/listening-card/assets/listening.svg" width="280" alt="Current or most recent track on ListenBrainz">
-      </a>
-    </td>
+    </td>      
   </tr>
 </table>
-
+<p align="center">
+  <a href="https://github.com/users/aaradhychinche-alt/contributions">
+  <img src="https://streak-stats.demolab.com/?user=aaradhychinche-alt&amp;theme=dark&amp;hide_border=true&amp;background=151619&amp;stroke=4B333B&amp;ring=E56171&amp;fire=F47880&amp;currStreakLabel=F47880&amp;sideLabels=E4DDE3&amp;dates=BFB3BA&amp;currStreakNum=F7F6F4&amp;sideNums=F7F6F4&amp;card_width=430&amp;disable_animations=true" width="430" alt="GitHub contributions, current streak, and longest streak">
+  </a>
+</p>
 <table width="100%">
   <tr>
     <td width="73%" align="left">
@@ -37,7 +36,7 @@
   <img src="./assets/technology-stack.svg" width="540" alt="Infrastructure: Go, Rust, Kubernetes, Docker, Linux. Observability and Testing: Prometheus, Grafana, Playwright. Applications and Data: TypeScript, Python, React, Node.js, PostgreSQL.">
 </p>
 
-<br><br>
+<br>
 
 <h2 align="center">Selected Projects</h2>
 
@@ -70,11 +69,7 @@
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/users/aaradhychinche-alt/contributions">
-  <img src="https://streak-stats.demolab.com/?user=aaradhychinche-alt&amp;theme=dark&amp;hide_border=true&amp;background=151619&amp;stroke=4B333B&amp;ring=E56171&amp;fire=F47880&amp;currStreakLabel=F47880&amp;sideLabels=E4DDE3&amp;dates=BFB3BA&amp;currStreakNum=F7F6F4&amp;sideNums=F7F6F4&amp;card_width=430&amp;disable_animations=true" width="430" alt="GitHub contributions, current streak, and longest streak">
-  </a>
-</p>
+
 
 <br>
 
