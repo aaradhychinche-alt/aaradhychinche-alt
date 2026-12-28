@@ -1,5 +1,9 @@
 <img src="./assets/spider-verse-banner.svg" width="100%" alt="Aaradhy Chinche, Friendly Neighbourhood Builder. Red halftone skyline with a spider emblem.">
 
+<p align="center">
+  <a href="https://github.com/sponsors/aaradhychinche-alt"><img src="./assets/sponsor.svg" width="151" height="36" alt="Sponsor Aaradhy Chinche on GitHub"></a>
+</p>
+
 <table width="100%">
   <tr>
     <td width="34%" align="center">
@@ -16,11 +20,31 @@
 </table>
 
 
-## About
+<table width="100%">
+  <tr>
+    <td width="60%" align="center">
+      <h3>🕷️ About Me</h3>
+      <p>I’m a computer science student working on Kubernetes tooling, observability, and reliability. I founded <a href="https://www.whatbreaks.dev/">WhatBreaks</a> and built its <a href="https://github.com/WhatBreaks/WhatBreaks">open-source tool</a> to show which workloads, services, and routes a Kubernetes change could affect before it’s applied.</p>
+      <p>I’ve also contributed fixes, CI improvements, and documentation across open-source projects including KubeStellar, Konflux CI, Volcano, and WasmEdge. My <a href="https://github.com/aaradhychinche-alt/observability-demo">pipeline observability demo</a> shows how per-stage metrics and correlated logs can help pinpoint where a message pipeline failed.</p>
+    </td>
+    <td width="40%" align="center">
+      <img src="https://media.giphy.com/media/l36kU80xPf0ojG0Erg/giphy.gif" width="100%" alt="Two Spider-Men pointing at each other">
+    </td>
+  </tr>
+</table>
 
-I’m a computer science student working on Kubernetes tooling, observability, and reliability. I founded [WhatBreaks](https://www.whatbreaks.dev/) and built its [open-source tool](https://github.com/WhatBreaks/WhatBreaks) to show which workloads, services, and routes a Kubernetes change could affect before it’s applied.
+<br><br>
 
-I’ve also contributed fixes, CI improvements, and documentation across open-source projects including KubeStellar, Konflux CI, Volcano, and WasmEdge. My [pipeline observability demo](https://github.com/aaradhychinche-alt/observability-demo) shows how per-stage metrics and correlated logs can help pinpoint where a message pipeline failed.
+<h2 align="center">🕸️ Technologies &amp; Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,ts,go,rust,py&amp;theme=dark" alt="React, Next.js, Node.js, Express, TypeScript, Go, Rust, and Python">
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,postgres,mongodb,redis,mysql&amp;theme=dark" alt="HTML, CSS, Tailwind CSS, Bootstrap, PostgreSQL, MongoDB, Redis, and MySQL">
+  <br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,kubernetes,prometheus,grafana&amp;theme=dark" alt="Git, GitHub, Linux, Docker, Kubernetes, Prometheus, and Grafana">&nbsp;
+  <img src="./assets/playwright-tile.svg" width="48" height="48" alt="Playwright">
+</p>
 
 ## Selected projects
 
@@ -54,16 +78,19 @@ A mobile app for tracking personal loans, partial repayments, and overdue balanc
 
 <sub>React Native · TypeScript · PostgreSQL</sub>
 
-## Technical stack
+<h2 align="center">📈 Hero Stats</h2>
 
-| Area | Tools |
-| --- | --- |
-| **Infrastructure** | ![Go](https://img.shields.io/badge/Go-342330?style=for-the-badge&logo=go&logoColor=F7DCE4) ![Rust](https://img.shields.io/badge/Rust-342330?style=for-the-badge&logo=rust&logoColor=F7DCE4) ![Kubernetes](https://img.shields.io/badge/Kubernetes-342330?style=for-the-badge&logo=kubernetes&logoColor=F7DCE4) ![Docker](https://img.shields.io/badge/Docker-342330?style=for-the-badge&logo=docker&logoColor=F7DCE4) ![Linux](https://img.shields.io/badge/Linux-342330?style=for-the-badge&logo=linux&logoColor=F7DCE4) |
-| **Observability & testing** | ![Prometheus](https://img.shields.io/badge/Prometheus-302737?style=for-the-badge&logo=prometheus&logoColor=F7DCE4) ![Grafana](https://img.shields.io/badge/Grafana-302737?style=for-the-badge&logo=grafana&logoColor=F7DCE4) ![Playwright](https://img.shields.io/badge/Playwright-302737?style=for-the-badge) |
-| **Applications & data** | ![TypeScript](https://img.shields.io/badge/TypeScript-252c3a?style=for-the-badge&logo=typescript&logoColor=F7DCE4) ![Python](https://img.shields.io/badge/Python-252c3a?style=for-the-badge&logo=python&logoColor=F7DCE4) ![React](https://img.shields.io/badge/React-252c3a?style=for-the-badge&logo=react&logoColor=F7DCE4) ![Node.js](https://img.shields.io/badge/Node.js-252c3a?style=for-the-badge&logo=nodedotjs&logoColor=F7DCE4) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252c3a?style=for-the-badge&logo=postgresql&logoColor=F7DCE4) |
+<table width="100%">
+  <tr>
+    <td width="55%" align="center">
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=aaradhychinche-alt&amp;show_icons=true&amp;bg_color=151619&amp;title_color=FF8CA0&amp;text_color=F3EBF0&amp;icon_color=C76C91&amp;border_color=694356&amp;rank_icon=github&amp;include_all_commits=true&amp;disable_animations=true" height="150" alt="GitHub stats for Aaradhy Chinche">
+    </td>
+    <td width="45%" align="center">
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aaradhychinche-alt&amp;layout=compact&amp;bg_color=151619&amp;title_color=FF8CA0&amp;text_color=F3EBF0&amp;border_color=694356&amp;langs_count=6&amp;disable_animations=true" height="150" alt="Most used languages in public GitHub repositories">
+    </td>
+  </tr>
+</table>
+
+<br>
 
 <a href="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg"><img src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/spider-verse-skyline.svg" width="100%" alt="Spider-Verse 3D skyline of Aaradhy Chinche’s public GitHub contributions"></a>
-
-
-
-<img src="https://raw.githubusercontent.com/aaradhychinche-alt/aaradhychinche-alt/skyline/assets/profile-stats.svg" width="100%" alt="Language breakdown for public repositories and a radar chart of commits, issues, pull requests, reviews, and new repositories over the last 365 days.">
