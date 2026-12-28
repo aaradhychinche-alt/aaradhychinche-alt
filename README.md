@@ -23,7 +23,7 @@
 <table width="100%">
   <tr>
     <td width="60%" align="center">
-      <h3>🕷️ About Me</h3>
+      <h3>About Me</h3>
       <p>I’m a computer science student working on Kubernetes tooling, observability, and reliability. I founded <a href="https://www.whatbreaks.dev/">WhatBreaks</a> and built its <a href="https://github.com/WhatBreaks/WhatBreaks">open-source tool</a> to show which workloads, services, and routes a Kubernetes change could affect before it’s applied.</p>
       <p>I’ve also contributed fixes, CI improvements, and documentation across open-source projects including KubeStellar, Konflux CI, Volcano, and WasmEdge. My <a href="https://github.com/aaradhychinche-alt/observability-demo">pipeline observability demo</a> shows how per-stage metrics and correlated logs can help pinpoint where a message pipeline failed.</p>
     </td>
