@@ -35,7 +35,7 @@
 
 <br><br>
 
-<h2 align="center">🕸️ Technologies &amp; Tools</h2>
+<h2 align="center"> Technologies &amp; Tools</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,ts,go,rust,py&amp;theme=dark" alt="React, Next.js, Node.js, Express, TypeScript, Go, Rust, and Python">
@@ -64,7 +64,7 @@
   <a href="https://github.com/aaradhychinche-alt/MiniLedger"><img src="./assets/projects/miniledger.svg" width="360" alt="MiniLedger. A mobile app for tracking personal loans, partial repayments, and overdue balances. Tools: React Native, TypeScript, PostgreSQL."></a>
 </p>
 
-<h2 align="center">📈 Hero Stats</h2>
+<h2 align="center">Hero Stats</h2>
 
 <table align="center" width="100%">
   <tr>
